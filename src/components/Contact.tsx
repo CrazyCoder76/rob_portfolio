@@ -104,7 +104,7 @@ export function Contact() {
             <Button
               href={personalInfo.resumePath}
               variant="primary"
-              download
+              download={personalInfo.resumeDownloadName}
               className="w-full sm:w-auto"
             >
               Download Resume

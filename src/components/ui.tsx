@@ -48,7 +48,7 @@ interface ButtonProps {
   children: ReactNode;
   variant?: "primary" | "secondary" | "outline";
   external?: boolean;
-  download?: boolean;
+  download?: boolean | string;
   onClick?: () => void;
   className?: string;
 }
@@ -78,7 +78,7 @@ export function Button({
     onClick,
     className: `${baseStyles} ${variants[variant]} ${className}`,
     ...(external && { target: "_blank", rel: "noopener noreferrer" }),
-    ...(download && { download: true }),
+    ...(download && { download: download === true ? "" : download }),
   };
 
   return <a {...props}>{children}</a>;

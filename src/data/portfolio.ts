@@ -36,7 +36,8 @@ export const personalInfo = {
   phone: "+1 6507613437",
   linkedin: "https://www.linkedin.com/in/robert-n-1492a0418/",
   github: "https://github.com/CrazyCoder76",
-  resumePath: "/Robert_N_Resume.pdf",
+  resumePath: "/Robert.pdf",
+  resumeDownloadName: "Robert_N_Resume.pdf",
 };
 
 export const professionalSummary =
